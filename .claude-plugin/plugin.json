@@ -1,0 +1,9 @@
+{
+    "name":  "kbmeter",
+    "version":  "0.1.0",
+    "description":  "Shows your Claude 5-hour usage on a Lenovo 4-zone RGB keyboard and in the status line.",
+    "license":  "MIT",
+    "author":  {
+                   "name":  "Dharshanbala007"
+               }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "kbmeter",
+  "owner": { "name": "kbmeter" },
+  "plugins": [{ "name": "kbmeter", "source": "./", "description": "Claude usage meter for Lenovo 4-zone RGB keyboards." }]
+}
