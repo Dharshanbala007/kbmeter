@@ -32,6 +32,7 @@ function main() {
   console.log(text(five, data?.rate_limits?.seven_day?.used_percentage));
 
   if (!Number.isFinite(five) || !config.exe || !fs.existsSync(config.exe)) return;
+  if (fs.existsSync(path.join(__dirname, 'off'))) return; // turned off with /meter off
   const state = path.join(__dirname, 'last-colors.txt'); // delete to force a resend
   const next = colors(five);
   try { last = fs.readFileSync(state, 'utf8'); } catch {}

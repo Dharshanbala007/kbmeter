@@ -54,7 +54,7 @@ async function install(textOnly) {
   const exe = textOnly ? null : await getTool();
   fs.copyFileSync(path.join(__dirname, 'statusline.js'), path.join(dir, 'statusline.js'));
   fs.writeFileSync(configFile, JSON.stringify({ exe, previous }, null, 2) + '\n');
-  fs.rmSync(path.join(dir, 'last-colors.txt'), { force: true });
+  for (const f of ['last-colors.txt', 'off']) fs.rmSync(path.join(dir, f), { force: true });
   if (fs.existsSync(settingsFile)) fs.copyFileSync(settingsFile, settingsFile + '.bak-kbmeter');
   save({ ...settings, statusLine: { ...settings.statusLine, type: 'command', command } });
   console.log('Connected. Restart Claude Code and send a message.');
